@@ -1,0 +1,7 @@
+id = "graphite"
+name = "Graphite"
+version = "0.0.1"
+schema_version = 1
+authors = ["thephilcode"]
+description = "A darker, flatter reinterpretation of One Dark with graphite surfaces, warm syntax accents, and reduced saturation designed for distraction-free development."
+repository = "https://github.com/thephilcode/graphite-zed-extension"
